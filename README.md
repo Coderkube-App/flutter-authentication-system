@@ -1,24 +1,24 @@
-# 🔐 Flutter Firebase Auth System
+# Flutter Firebase Auth System
 
 A complete authentication system built using Flutter and Firebase, supporting multiple sign-in methods including Email/Password, Google Sign-In, and Apple Sign-In.
 
 ---
 
-## 🚀 Features
+## Features
 
-- ✅ Email & Password Authentication
-- ✅ Google Sign-In (OAuth)
-- ✅ Apple Sign-In (iOS)
-- ✅ Firebase Authentication Integration
-- ✅ Cloud Firestore User Data Storage
-- ✅ New User Detection & Profile Creation
-- ✅ Clean Architecture (Service + Controller)
-- ✅ GetX State Management
-- ✅ Loading & Error Handling UI
+- Email & Password Authentication
+- Google Sign-In (OAuth)
+- Apple Sign-In (iOS)
+- Firebase Authentication Integration
+- Cloud Firestore User Data Storage
+- New User Detection & Profile Creation
+- Clean Architecture (Service + Controller)
+- GetX State Management
+- Loading & Error Handling UI
 
 ---
 
-## 📱 Screens
+## Screens
 
 - Login Screen
 - Sign Up Screen
@@ -26,7 +26,7 @@ A complete authentication system built using Flutter and Firebase, supporting mu
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - Flutter
 - Firebase Authentication
@@ -37,7 +37,7 @@ A complete authentication system built using Flutter and Firebase, supporting mu
 
 ---
 
-## ⚙️ Setup Instructions
+## Setup Instructions
 
 ### 1. Clone the Repository
 
@@ -58,11 +58,11 @@ flutter pub get
 
 ### 3. Firebase Setup
 
-#### 🔹 Create Firebase Project
+#### Create Firebase Project
 - Go to Firebase Console
 - Create a new project
 
-#### 🔹 Add Apps
+#### Add Apps
 - Add Android & iOS apps
 - Download config files:
     - `google-services.json` → `android/app/`
@@ -72,11 +72,9 @@ flutter pub get
 
 ### 4. Enable Authentication Methods
 
-In Firebase Console:
-
-- Email/Password ✅
-- Google Sign-In ✅
-- Apple Sign-In ✅
+- Email/Password
+- Google Sign-In
+- Apple Sign-In
 
 ---
 
@@ -85,7 +83,7 @@ In Firebase Console:
 #### Enable Apple Sign-In
 - Open project in Xcode
 - Go to Runner → Signing & Capabilities
-- Add **Sign In with Apple**
+- Add Sign In with Apple
 
 #### Set iOS Deployment Target
 ```
@@ -93,7 +91,7 @@ iOS 15.0+
 ```
 
 #### Add URL Scheme (Google Sign-In)
-Update `Info.plist` with `REVERSED_CLIENT_ID` from `GoogleService-Info.plist`
+- Update `Info.plist` with `REVERSED_CLIENT_ID` from `GoogleService-Info.plist`
 
 ---
 
@@ -119,7 +117,7 @@ flutter run
 
 ---
 
-## 🔑 Authentication Flow
+## Authentication Flow
 
 ### Email/Password
 - User registers or logs in
@@ -135,10 +133,10 @@ flutter run
 
 ---
 
-## 🧠 Important Notes
+## Important Notes
 
-- Apple returns email and name **only on first login**
-- Always handle `null` values safely
+- Apple returns email and name only on first login
+- Always handle null values safely
 - Ensure Bundle ID matches across:
     - Firebase
     - Xcode
@@ -146,7 +144,7 @@ flutter run
 
 ---
 
-## ⚠️ Common Issues & Fixes
+## Common Issues & Fixes
 
 | Issue | Solution |
 |------|--------|
@@ -158,7 +156,7 @@ flutter run
 
 ---
 
-## 🔐 Firestore Rules (Basic Example)
+## Firestore Rules (Basic Example)
 
 ```js
 rules_version = '2';
@@ -173,6 +171,6 @@ service cloud.firestore {
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the Apache-2.0 License.
