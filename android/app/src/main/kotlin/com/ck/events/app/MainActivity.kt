@@ -1,4 +1,4 @@
-package com.example.flutter_firebase_auth
+package com.ck.events.app
 
 import io.flutter.embedding.android.FlutterActivity
 
